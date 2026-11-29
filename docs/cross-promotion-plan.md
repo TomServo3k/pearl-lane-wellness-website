@@ -15,7 +15,16 @@ Be selective about audience fit. A wellness promo on Veteran Voices needs to fee
 
 ## Sponsoring Veteran Voices SITREP
 
-Assumes SITREP is a Veteran Voices newsletter or report.
+SITREP is a Veteran Voices podcast.
+
+**Podcast-specific approach**
+
+- **Use a short host-read spot** (15-30 seconds) rather than a produced ad, in the host's own voice. Place it as a pre-roll or mid-roll, and keep it consistent across episodes.
+- **Say the disclosure out loud**: "SITREP is sponsored by Pearl Lane Media, the company that also produces Veteran Voices." Repeat the relationship in the show notes.
+- **Give listeners one easy thing to remember**: a short vanity URL such as pearllanemedia.com/sitrep that redirects to the hub with UTM tags, so the link works when spoken and tracks listens.
+- **Put the sponsor line and link in every episode's show notes** and on the SITREP page.
+- **Keep audio claims clean.** Anything said on air is advertising. Do not mention Wellness health benefits in the spot; if Wellness comes up, say only that you can book a call to learn more.
+- **Measure** by visits to the vanity URL and call bookings tagged with the SITREP source.
 
 - **Sponsor as Pearl Lane Media, not Wellness.** A brand-level sponsorship of a veteran audience builds trust. Pitching a health product directly to veterans draws more scrutiny and more health-claim risk.
 - **Disclose the relationship.** Use plain wording such as "Sponsored by Pearl Lane Media, which also produces Veteran Voices."
@@ -28,3 +37,16 @@ Assumes SITREP is a Veteran Voices newsletter or report.
 - List all apps and sites to include.
 - Draft the shared footer snippet and the hub page structure.
 - Confirm what SITREP is and agree the sponsor wording.
+
+## Recommended steps
+
+1. **Inventory every property.** List all websites and apps, with URL, owner account, and where each can show a link (footer, About screen, store listing).
+2. **Build the pearllanemedia.com hub page** listing each property with a one-line description and link.
+3. **Write the shared footer snippet**, with identical wording and link on every site, and add it to Pearl Lane Wellness (already has the line) and Veteran Voices first.
+4. **Add the `Organization` / `parentOrganization` structured data** to each site.
+5. **Update app listings and About screens** to point to pearllanemedia.com as the developer site.
+6. **Set up UTM-tagged links** for each cross-link, plus a redirect at pearllanemedia.com/sitrep.
+7. **Decide the SITREP sponsor wording** and write a 15-30 second host-read spot with the spoken disclosure.
+8. **Add the sponsor line and link to SITREP show notes** and the SITREP page, starting with the next episode.
+9. **Check compliance** of any Wellness mention against LifeWave's distributor advertising rules before it airs.
+10. **Review results after 30-60 days**: hub visits, vanity URL visits, call bookings by source. Adjust or drop what isn't working.
