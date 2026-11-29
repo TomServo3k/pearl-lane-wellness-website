@@ -32,16 +32,10 @@ SITREP is a Veteran Voices podcast.
 - **If promoting Wellness there**, use the "talk to us" call-booking approach and the compliant language on the Wellness site. Check LifeWave's distributor advertising rules before anything goes out.
 - **Track it** with its own UTM link to see whether the sponsorship sends people anywhere.
 
-## Next steps
-
-- List all apps and sites to include.
-- Draft the shared footer snippet and the hub page structure.
-- Confirm what SITREP is and agree the sponsor wording.
-
 ## Recommended steps
 
 1. **Inventory every property.** List all websites and apps, with URL, owner account, and where each can show a link (footer, About screen, store listing).
-2. **Build the pearllanemedia.com hub page** listing each property with a one-line description and link.
+2. **Extend the existing pearllanemedia.com "Our apps" list instead of building a new hub.** Add Veteran Voices (with a "Listen to SITREP" button and the sponsor line) and Pearl Lane Wellness (linking to the call-booking page) as cards, alongside Larry Folding Art. Rename the section and hero so they cover media and websites, not just software (for example "Our work", grouped as Software, Media and Websites).
 3. **Write the shared footer snippet**, with identical wording and link on every site, and add it to Pearl Lane Wellness (already has the line) and Veteran Voices first.
 4. **Add the `Organization` / `parentOrganization` structured data** to each site.
 5. **Update app listings and About screens** to point to pearllanemedia.com as the developer site.
