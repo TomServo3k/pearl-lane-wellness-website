@@ -4,6 +4,10 @@
     "public": "public",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "cleanUrls": true,
+    "redirects": [
+      { "source": "/zoom", "destination": "https://us06web.zoom.us/j/5303388173", "type": 302 },
+      { "source": "/zoom/", "destination": "https://us06web.zoom.us/j/5303388173", "type": 302 }
+    ],
     "headers": [
       {
         "source": "**/*.@(png|jpg|jpeg|webp|svg|ico)",
